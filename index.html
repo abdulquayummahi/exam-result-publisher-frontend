@@ -4,90 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard | ExamNotifier</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/index.css">
 </head>
 <body>
 <aside class="sidebar">
-    <div class="brand">
-        <span class="nav-icon">📊</span> <span>ExamResults</span>
-    </div>
+    <div class="brand"><span class="nav-icon">📊</span> <span>ExamResults</span></div>
     <nav class="nav-links">
-        <a href="index.html" class="nav-item">
-            <span class="nav-icon">🏠</span> <span>Dashboard</span>
-        </a>
-        <a href="students.html" class="nav-item">
-            <span class="nav-icon">👨‍🎓</span> <span>Students</span>
-        </a>
-        <a href="exams.html" class="nav-item">
-            <span class="nav-icon">📝</span> <span>Exams</span>
-        </a>
-        <a href="results.html" class="nav-item">
-            <span class="nav-icon">🏆</span> <span>Results</span>
-        </a>
+        <a href="index.html" class="nav-item active"><span class="nav-icon">🏠</span> <span>Dashboard</span></a>
+        <a href="students.html" class="nav-item"><span class="nav-icon">👨‍🎓</span> <span>Students</span></a>
+        <a href="exams.html" class="nav-item"><span class="nav-icon">📝</span> <span>Exams</span></a>
+        <a href="results.html" class="nav-item"><span class="nav-icon">🏆</span> <span>Results</span></a>
     </nav>
 </aside>
-
 <main class="main-content">
-    <div class="header-area">
-        <h1 class="page-title">Dashboard</h1>
-        <p class="subtitle">Overview of students, exams, and published results.</p>
-    </div>
-
+    <div class="header-area"><h1 class="page-title">Dashboard</h1><p class="subtitle">Overview of students, exams, and published results.</p></div>
     <div class="stats-grid">
-        <div class="stat-card card-blue">
-            <div class="stat-info">
-                <h3>Total Students</h3>
-                <div class="number" id="total-students">0</div>
-            </div>
-            <div class="stat-icon">👤</div>
-        </div>
-        <div class="stat-card card-purple">
-            <div class="stat-info">
-                <h3>Total Exams</h3>
-                <div class="number" id="total-exams">0</div>
-            </div>
-            <div class="stat-icon">📝</div>
-        </div>
-        <div class="stat-card card-green">
-            <div class="stat-info">
-                <h3>Total Results</h3>
-                <div class="number" id="total-results">0</div>
-            </div>
-            <div class="stat-icon">📊</div>
-        </div>
-        <div class="stat-card card-orange">
-            <div class="stat-info">
-                <h3>Published Results</h3>
-                <div class="number" id="published-results">0</div>
-            </div>
-            <div class="stat-icon">✅</div>
-        </div>
+        <div class="stat-card card-blue"><div class="stat-info"><h3>Total Students</h3><div class="number" id="total-students">0</div></div><div class="stat-icon">👤</div></div>
+        <div class="stat-card card-purple"><div class="stat-info"><h3>Total Exams</h3><div class="number" id="total-exams">0</div></div><div class="stat-icon">📝</div></div>
+        <div class="stat-card card-green"><div class="stat-info"><h3>Total Results</h3><div class="number" id="total-results">0</div></div><div class="stat-icon">📊</div></div>
+        <div class="stat-card card-orange"><div class="stat-info"><h3>Published Results</h3><div class="number" id="published-results">0</div></div><div class="stat-icon">✅</div></div>
     </div>
-
     <h2 style="margin-top: 3rem; margin-bottom: 0.5rem; color: #1e293b;">Quick Actions</h2>
-    <p class="subtitle">Navigate to different sections of the application</p>
-
     <div class="action-grid">
-        <div class="action-card">
-            <div class="action-icon-circle">👨‍🎓</div>
-            <h3>Manage Students</h3>
-            <p>Add, edit, or remove students from the system</p>
-            <a href="students.html" class="action-btn">Go to Students</a>
-        </div>
-        <div class="action-card">
-            <div class="action-icon-circle">📝</div>
-            <h3>Manage Exams</h3>
-            <p>Create and organize examinations</p>
-            <a href="exams.html" class="action-btn">Go to Exams</a>
-        </div>
-        <div class="action-card">
-            <div class="action-icon-circle">🏆</div>
-            <h3>Manage Results</h3>
-            <p>Enter scores and publish exam results</p>
-            <a href="results.html" class="action-btn">Go to Results</a>
-        </div>
+        <div class="action-card"><div class="action-icon-circle">👨‍🎓</div><h3>Manage Students</h3><p>Add, edit, or remove students</p><a href="students.html" class="action-btn">Go to Students</a></div>
+        <div class="action-card"><div class="action-icon-circle">📝</div><h3>Manage Exams</h3><p>Create and organize examinations</p><a href="exams.html" class="action-btn">Go to Exams</a></div>
+        <div class="action-card"><div class="action-icon-circle">🏆</div><h3>Manage Results</h3><p>Enter scores and publish results</p><a href="results.html" class="action-btn">Go to Results</a></div>
     </div>
 </main>
-<script src="app.js"></script>
+<script src="js/main.js"></script>
+<script src="js/index.js"></script>
 </body>
 </html>

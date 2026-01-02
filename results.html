@@ -4,101 +4,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Results | ExamNotifier</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/results.css">
 </head>
 <body>
 <aside class="sidebar">
-    <div class="brand">
-        <span class="nav-icon">🎓</span> <span>ExamNotifier</span>
-    </div>
+    <div class="brand"><span class="nav-icon">📊</span> <span>ExamResults</span></div>
     <nav class="nav-links">
-        <a href="index.html" class="nav-item">
-            <span class="nav-icon">📊</span> <span>Dashboard</span>
-        </a>
-        <a href="students.html" class="nav-item">
-            <span class="nav-icon">👥</span> <span>Students</span>
-        </a>
-        <a href="exams.html" class="nav-item">
-            <span class="nav-icon">📝</span> <span>Exams</span>
-        </a>
-        <a href="results.html" class="nav-item active">
-            <span class="nav-icon">🏆</span> <span>Results</span>
-        </a>
+        <a href="index.html" class="nav-item"><span class="nav-icon">🏠</span> <span>Dashboard</span></a>
+        <a href="students.html" class="nav-item"><span class="nav-icon">👨‍🎓</span> <span>Students</span></a>
+        <a href="exams.html" class="nav-item"><span class="nav-icon">📝</span> <span>Exams</span></a>
+        <a href="results.html" class="nav-item active"><span class="nav-icon">🏆</span> <span>Results</span></a>
     </nav>
 </aside>
-
 <main class="main-content">
-    <div class="header-area">
-        <h1 class="page-title">Result Management</h1>
-        <p class="subtitle">Enter scores and publish results to students.</p>
+    <div class="header-area"><h1 class="page-title">Result Management</h1></div>
+    <div class="stats-grid">
+        <div class="stat-card"><div class="stat-info"><h3>Total Results</h3><div class="number" id="r-total-count">0</div></div><div class="stat-icon">📈</div></div>
+        <div class="stat-card"><div class="stat-info"><h3>Published</h3><div class="number" id="r-published-count" style="color: var(--success);">0</div></div><div class="stat-icon" style="color: var(--success);">✅</div></div>
     </div>
-
-    <div class="stats-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-bottom: 2rem;">
-        <div class="stat-card">
-            <div class="stat-info">
-                <h3>Total Results</h3>
-                <div class="number" id="r-total-count">0</div>
-            </div>
-            <div class="stat-icon">📈</div>
-        </div>
-        <div class="stat-card">
-            <div class="stat-info">
-                <h3>Published</h3>
-                <div class="number" id="r-published-count" style="color: var(--success);">0</div>
-            </div>
-            <div class="stat-icon" style="color: var(--success);">✅</div>
-        </div>
-    </div>
-
     <div class="card-panel">
         <h3 style="margin-top: 0;">Enter Student Score</h3>
         <form id="add-result-form">
             <div class="form-row">
-                <div>
-                    <label>Select Student</label>
-                    <select id="r-student" required>
-                        <option value="">-- Choose Student --</option>
-                    </select>
-                </div>
-                <div>
-                    <label>Select Exam</label>
-                    <select id="r-exam" required>
-                        <option value="">-- Choose Exam --</option>
-                    </select>
-                </div>
+                <div><label>Select Student</label><select id="r-student" required><option value="">-- Choose Student --</option></select></div>
+                <div><label>Select Exam</label><select id="r-exam" required><option value="">-- Choose Exam --</option></select></div>
             </div>
             <div class="form-row">
-                <div>
-                    <label>Score (0-100)</label>
-                    <input type="number" id="r-score" min="0" max="100" placeholder="0" required>
-                </div>
-                <div>
-                    <label>Projected Grade</label>
-                    <div style="padding: 10px; background: #f3f4f6; border: 1px solid var(--border); border-radius: 8px; font-weight: bold; color: var(--primary);">
-                        Grade: <span id="r-grade-display">-</span>
-                    </div>
-                </div>
+                <div><label>Score (0-100)</label><input type="number" id="r-score" min="0" max="100" placeholder="0" required></div>
+                <div><label>Projected Grade</label><div style="padding: 10px; background: #f3f4f6; border: 1px solid var(--border); border-radius: 8px; font-weight: bold; color: var(--primary);">Grade: <span id="r-grade-display">-</span></div></div>
             </div>
             <button type="submit" class="btn btn-primary">Save Result</button>
         </form>
     </div>
-
     <div class="table-container">
-        <table>
-            <thead>
-            <tr>
-                <th>Student</th>
-                <th>Exam Details</th>
-                <th>Score</th>
-                <th>Grade</th>
-                <th>Publication Status</th>
-                <th>Actions</th>
-            </tr>
-            </thead>
-            <tbody id="result-table-body"></tbody>
-        </table>
+        <table><thead><tr><th>Student</th><th>Exam Details</th><th>Score</th><th>Grade</th><th>Publication Status</th><th>Actions</th></tr></thead><tbody id="result-table-body"></tbody></table>
     </div>
 </main>
-<script src="app.js"></script>
+<script src="js/main.js"></script>
+<script src="js/results.js"></script>
 </body>
 </html>

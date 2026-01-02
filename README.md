@@ -25,14 +25,24 @@ It is the perfect starting point to understand how **Web Apps** function before 
 
 ## 📂 Project Map
 
-Here is a quick tour of the files in this folder:
+The project is organized into modular files to keep the code clean and manageable:
 
-* `index.html` - **The Dashboard.** Your command center showing quick stats.
-* `students.html` - **The Registry.** Where you add or edit student details.
-* `exams.html` - **The Schedule.** Where you plan new exams.
-* `results.html` - **The Gradebook.** Where you link students to exams and give scores.
-* `css/style.css` - **The Look.** Stylesheets that make the app look modern and professional.
-* `js/app.js` - **The Brain.** The JavaScript code that handles logic, saves data, and calculates grades.
+* **The Web Pages (HTML)**
+    * `index.html` - **The Dashboard.** Your command center showing quick stats.
+    * `students.html` - **The Registry.** Where you add or edit student details.
+    * `exams.html` - **The Schedule.** Where you plan new exams.
+    * `results.html` - **The Gradebook.** Where you link students to exams and give scores.
+
+* **The Styling (CSS)**
+    * `css/main.css` - **Global Styles.** The master stylesheet for the sidebar, layout, and colors.
+    * `css/index.css`, `css/students.css`... - **Page Styles.** Specific designs for individual pages.
+
+* **The Logic (JavaScript)**
+    * `js/main.js` - **The Core.** Handles data loading and saving to LocalStorage.
+    * `js/index.js`, `js/students.js`... - **Page Logic.** Specific actions and event listeners for each page.
+
+* **Documentation**
+    * `README_DATA_EVENTS.md` - **The Developer Manual.** A technical breakdown of the data and events used in the code.
 
 ## 🛠️ How to Run It
 

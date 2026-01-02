@@ -4,83 +4,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Exams | ExamNotifier</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/exams.css">
 </head>
 <body>
 <aside class="sidebar">
-    <div class="brand">
-        <span class="nav-icon">🎓</span> <span>ExamNotifier</span>
-    </div>
+    <div class="brand"><span class="nav-icon">📊</span> <span>ExamResults</span></div>
     <nav class="nav-links">
-        <a href="index.html" class="nav-item">
-            <span class="nav-icon">📊</span> <span>Dashboard</span>
-        </a>
-        <a href="students.html" class="nav-item">
-            <span class="nav-icon">👥</span> <span>Students</span>
-        </a>
-        <a href="exams.html" class="nav-item active">
-            <span class="nav-icon">📝</span> <span>Exams</span>
-        </a>
-        <a href="results.html" class="nav-item">
-            <span class="nav-icon">🏆</span> <span>Results</span>
-        </a>
+        <a href="index.html" class="nav-item"><span class="nav-icon">🏠</span> <span>Dashboard</span></a>
+        <a href="students.html" class="nav-item"><span class="nav-icon">👨‍🎓</span> <span>Students</span></a>
+        <a href="exams.html" class="nav-item active"><span class="nav-icon">📝</span> <span>Exams</span></a>
+        <a href="results.html" class="nav-item"><span class="nav-icon">🏆</span> <span>Results</span></a>
     </nav>
 </aside>
-
 <main class="main-content">
-    <div class="header-area">
-        <h1 class="page-title">Exam Schedules</h1>
-        <p class="subtitle">Create and organize upcoming examinations.</p>
+    <div class="header-area"><h1 class="page-title">Exam Schedules</h1></div>
+    <div class="stats-grid">
+        <div class="stat-card"><div class="stat-info"><h3>Scheduled Exams</h3><div class="number" id="e-total-count">0</div></div><div class="stat-icon">📝</div></div>
     </div>
-
-    <div class="stats-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-bottom: 2rem;">
-        <div class="stat-card">
-            <div class="stat-info">
-                <h3>Scheduled Exams</h3>
-                <div class="number" id="e-total-count">0</div>
-            </div>
-            <div class="stat-icon">📝</div>
-        </div>
-    </div>
-
     <div class="card-panel">
         <h3 style="margin-top: 0;">Create New Exam</h3>
         <form id="add-exam-form">
             <div class="form-row">
-                <div>
-                    <label>Course Code</label>
-                    <input type="text" id="e-course" placeholder="e.g. CS50P" required>
-                </div>
-                <div>
-                    <label>Exam Title</label>
-                    <input type="text" id="e-title" placeholder="e.g. Final Project" required>
-                </div>
+                <div><label>Course Code</label><input type="text" id="e-course" placeholder="e.g. CS50P" required></div>
+                <div><label>Exam Title</label><input type="text" id="e-title" placeholder="e.g. Final Project" required></div>
             </div>
-            <div class="form-row">
-                <div>
-                    <label>Date</label>
-                    <input type="date" id="e-date" required>
-                </div>
-            </div>
+            <div class="form-row"><div><label>Date</label><input type="date" id="e-date" required></div></div>
             <button type="submit" class="btn btn-primary">Schedule Exam</button>
         </form>
     </div>
-
     <div class="table-container">
-        <table>
-            <thead>
-            <tr>
-                <th>Course</th>
-                <th>Exam Title</th>
-                <th>Date</th>
-                <th>Status</th>
-                <th>Actions</th>
-            </tr>
-            </thead>
-            <tbody id="exam-table-body"></tbody>
-        </table>
+        <table><thead><tr><th>Course</th><th>Title</th><th>Date</th><th>Status</th><th>Actions</th></tr></thead><tbody id="exam-table-body"></tbody></table>
     </div>
 </main>
-<script src="app.js"></script>
+<script src="js/main.js"></script>
+<script src="js/exams.js"></script>
 </body>
 </html>
